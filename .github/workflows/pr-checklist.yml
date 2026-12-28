@@ -16,11 +16,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
-      - name: Check that the author has read every change
+      - name: Check that the author has tested the change
         env:
           BODY: ${{ github.event.pull_request.body }}
         run: |
-          if ! grep -qiE "^- \[x\] I've read every change and can explain it" <<<"$BODY"; then
-            echo "::error::Read your changes, then tick \"I've read every change and can explain it\" in the PR description. If the line is missing, copy it from .github/pull_request_template.md."
+          # The second wording is the template's old box, still in pull requests opened before it changed.
+          if ! grep -qiE "^- \[x\] I've (tested this change myself|read every change and can explain it)" <<<"$BODY"; then
+            echo "::error::Test your change yourself, then tick \"I've tested this change myself\" in the PR description. If the line is missing, copy it from .github/pull_request_template.md."
             exit 1
           fi

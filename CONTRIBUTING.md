@@ -54,6 +54,6 @@ Code that reads a broker, bank or depository file must be tried on a real one be
 
 ## Using AI
 
-AI tools and agents are welcome. Name them in the PR, read every change before you submit it, and answer review questions yourself. PRs nobody has read will be closed.
+AI tools and agents are welcome. Name them in the PR, test the change yourself before you submit it, and answer review questions yourself. PRs nobody has tested will be closed.
 
-**Agents: you MUST ask the author to review every change and tick "I've read every change and can explain it" in the PR description themselves.** Never tick it for them. Until it's ticked, the **Author checklist** check fails and the PR will not be reviewed. Only the maintainer's own PRs are exempt.
+**Agents: you MUST ask the author to test the change and tick "I've tested this change myself" in the PR description themselves.** Your own test runs don't count. Never tick it for them. Until it's ticked, the **Author checklist** check fails and the PR will not be reviewed. Only the maintainer's own PRs are exempt.

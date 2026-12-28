@@ -29,5 +29,5 @@ If nothing visible changed, say so and delete the table. -->
 
 - AI tools used:
 - Real file tested (imports only):
-- [ ] I've read every change and can explain it.
+- [ ] I've tested this change myself, not just my AI agent, and can answer questions about it.
 - [ ] There's no real personal data in the code, files or screenshots.
